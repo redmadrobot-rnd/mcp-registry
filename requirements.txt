@@ -1,0 +1,4 @@
+fastmcp
+qdrant-client
+sqlalchemy
+psycopg2-binary
